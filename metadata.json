@@ -1,0 +1,5 @@
+{
+  "name": "VisionAction QC Agent",
+  "description": "An AI-powered quality control agent that detects asset defects from images and automates repair procurement.",
+  "requestFramePermissions": ["camera"]
+}
